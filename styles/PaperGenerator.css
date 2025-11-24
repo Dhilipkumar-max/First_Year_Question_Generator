@@ -1,0 +1,49 @@
+.paper-generator-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 32px;
+}
+
+.generator-form {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 32px;
+}
+
+.generate-button {
+  width: 100%;
+  padding: 14px;
+  background: #4F46E5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.paper-preview {
+  background: white;
+  padding: 32px;
+  border-radius: 16px;
+}
+
+.preview-question {
+  padding: 16px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.marks-badge {
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.download-button {
+  margin-top: 24px;
+  padding: 12px 24px;
+  background: #10B981;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

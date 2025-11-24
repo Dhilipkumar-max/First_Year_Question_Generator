@@ -1,0 +1,47 @@
+type User @table {
+  username: String!
+  password: String!
+  role: String!
+  createdAt: Timestamp!
+  email: String
+  displayName: String
+}
+
+type Subject @table {
+  name: String!
+  department: String!
+  createdAt: Timestamp!
+}
+
+type Unit @table {
+  subject: Subject!
+  name: String!
+  createdAt: Timestamp!
+}
+
+type Question @table {
+  creator: User!
+  subject: Subject!
+  unit: Unit!
+  text: String!
+  marks: Int!
+  difficulty: String!
+  createdAt: Timestamp!
+  options: String
+  answer: String
+}
+
+type QuestionPaper @table {
+  generator: User!
+  subject: Subject!
+  name: String!
+  totalMarks: Int!
+  createdAt: Timestamp!
+  instructions: String
+}
+
+type QuestionPaperQuestion @table(key: ["questionPaper", "question"]) {
+  questionPaper: QuestionPaper!
+  question: Question!
+  orderInPaper: Int!
+}
